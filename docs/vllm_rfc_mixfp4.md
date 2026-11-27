@@ -12,20 +12,23 @@ Measured in the paper, with each model's own maps:
 | RTX PRO 6000 (SM120) | 16x64 | <= 2.9% | within 1.1% |
 | RTX 5090 (SM120) | 16x64 | <= 2.6% | within 0.4% |
 
-New for this RFC: a shape sweep on GB200 over the fused projections (`qkv_proj`, `o_proj`, `gate_up_proj`, `down_proj`) of nine models from Llama-3.2-1B to Llama-3.1-405B. That is 33 distinct N x K, from 2048 x 2048 to 106496 x 16384, at six M, with half of the 256x64 tiles E0M3. Each cell is the time overhead in %, as the median over the 33 shapes with the minimum and maximum in parentheses; negative means faster.
+New for this RFC: a GB200 sweep over 33 projection shapes, from 2048 x 2048 (Llama-3.2-1B) to 106496 x 16384 (Llama-3.1-405B), with half of the 256x64 tiles E0M3. Time overhead; negative means faster:
 
-| M | 16 | 128 | 512 | 2048 | 8192 | 16384 |
-|---|---|---|---|---|---|---|
-| **Per-tile mechanism:** the paper's per-tile kernel vs its own stock NVFP4 build (same tile and epilogue) | +2.5 (-0.1 to +10.2) | +1.8 (-2.4 to +4.7) | +0.9 (-0.8 to +5.4) | +0.4 (-0.5 to +6.0) | +0.4 (-1.6 to +1.5) | +0.3 (-0.7 to +1.3) |
-| **Format flips:** proposed `cutlass_scaled_flipquant_mm`, 50% E0M3 map vs all-E2M1 map | +0.0 (-0.2 to +6.0) | +0.0 (-1.2 to +1.9) | -0.0 (-1.2 to +0.4) | -0.2 (-2.0 to +0.9) | -0.4 (-0.9 to +0.2) | -0.3 (-3.2 to +0.1) |
-| **Against vLLM today:** proposed `cutlass_scaled_flipquant_mm` vs `cutlass_scaled_fp4_mm` | -0.9 (-12.1 to +7.1) | -3.7 (-8.3 to +0.5) | -13.1 (-20.3 to -7.2) | -10.8 (-19.1 to -4.1) | -9.6 (-16.0 to -5.1) | -9.2 (-11.9 to -7.0) |
+| M | MixFP4 vs stock NVFP4, median | worst shape | Proposed kernel vs `cutlass_scaled_fp4_mm`, median |
+|---|---|---|---|
+| 16 | +2.5% | +10.2% | -0.9% |
+| 128 | +1.8% | +4.7% | -3.7% |
+| 512 | +0.9% | +5.4% | -13.1% |
+| 2048 | +0.4% | +6.0% | -10.8% |
+| 8192 | +0.4% | +1.5% | -9.6% |
+| 16384 | +0.3% | +1.3% | -9.2% |
 
-- **The per-tile mechanism costs a median +0.5% at M >= 128** (165 cells) and +0.4% at M >= 512.
-  - It is largest on small shapes at small M: with min(N, K) <= 2048 the median is +2.7% to +4.3% at M = 128 to 512, and single cells reach +6.0%.
-  - At M >= 8192 no shape is above +1.5%.
-- **The format itself is free.** A 50% E0M3 map runs as fast as an all-E2M1 map. The cost is reading the map and writing the instruction descriptor per MMA.
-- **The proposed kernel is faster than `cutlass_scaled_fp4_mm` in every cell at M >= 512**, by 4% to 26% in throughput (median 11%). Most of that is its epilogue, not the format; see section 3 and open question 1.
-- Single cells are noisy: the three rounds of one cell differ by 0.4 points (median) and 1.6 points (90th percentile). Method and per-shape tables are under "Any Other Things".
+- **MixFP4 costs under 1% at M >= 512 on the median shape.** This column compares the paper's per-tile kernel with its own stock NVFP4 build, so the two differ only in the per-tile format selection.
+- **The worst cases are small layers.** Every cell above +2.6% at M >= 2048 is the 2048 x 2048 shape.
+- **Which format a tile uses does not matter.** A 50% E0M3 map runs as fast as an all-E2M1 map (median difference within 0.4%).
+- **The proposed kernel is faster than `cutlass_scaled_fp4_mm` at every shape for M >= 512.** Most of that is its epilogue, not the format; see section 3 and open question 1.
+
+Method, noise and per-shape tables are under "Any Other Things".
 
 **Blackwell GPUs (SM100 and SM120) can run mixed-format NVFP4 MMAs**
 Each operand of an FP4 MMA can be read as either E2M1 (NVFP4) or E0M3 (uniform INT4), chosen separately for A and B and per MMA, so even E2M1 x E0M3 is possible at full FP4 speed. So E2M1 activations can be multiplied directly by E0M3 weights, without dequantizing and without an extra MMA.
