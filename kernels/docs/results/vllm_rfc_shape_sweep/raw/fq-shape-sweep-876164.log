@@ -1,0 +1,55 @@
+host=25a-ggpn03 arch=aarch64 job=876164 shard=3/4
+vllm=3389da61c7 (0 modified)
+name, driver_version, compute_cap
+NVIDIA GB200, 580.105.08, 10.0
+torch 2.14.0+cu132 cuda 13.2
+8 shapes, M=[16, 128, 512, 2048, 8192, 16384], rounds=3
+N=  2048 K=  6144 M=    16 | vllm_nvfp4=53 vllm_fq0=53 vllm_fq50=53 ref_stock=44 ref_tile0=43 ref_tile50=43 | 9s
+N=  2048 K=  6144 M=   128 | vllm_nvfp4=454 vllm_fq0=466 vllm_fq50=466 ref_stock=340 ref_tile0=332 ref_tile50=332 | 9s
+N=  2048 K=  6144 M=   512 | vllm_nvfp4=1094 vllm_fq0=1205 vllm_fq50=1205 ref_stock=1323 ref_tile0=1290 ref_tile50=1291 | 10s
+N=  2048 K=  6144 M=  2048 | vllm_nvfp4=3798 vllm_fq0=4390 vllm_fq50=4385 ref_stock=4718 ref_tile0=4634 ref_tile50=4649 | 11s
+N=  2048 K=  6144 M=  8192 | vllm_nvfp4=4400 vllm_fq0=4854 vllm_fq50=4870 ref_stock=5035 ref_tile0=4973 ref_tile50=5002 | 23s
+N=  2048 K=  6144 M= 16384 | vllm_nvfp4=4471 vllm_fq0=4904 vllm_fq50=4896 ref_stock=4941 ref_tile0=4919 ref_tile50=4931 | 26s
+N=  4096 K=  4096 M=    16 | vllm_nvfp4=86 vllm_fq0=86 vllm_fq50=86 ref_stock=75 ref_tile0=72 ref_tile50=72 | 8s
+N=  4096 K=  4096 M=   128 | vllm_nvfp4=652 vllm_fq0=696 vllm_fq50=689 ref_stock=575 ref_tile0=559 ref_tile50=557 | 8s
+N=  4096 K=  4096 M=   512 | vllm_nvfp4=1690 vllm_fq0=1949 vllm_fq50=1946 ref_stock=2195 ref_tile0=2125 ref_tile50=2125 | 9s
+N=  4096 K=  4096 M=  2048 | vllm_nvfp4=4077 vllm_fq0=4479 vllm_fq50=4512 ref_stock=4666 ref_tile0=4623 ref_tile50=4673 | 14s
+N=  4096 K=  4096 M=  8192 | vllm_nvfp4=4341 vllm_fq0=4744 vllm_fq50=4747 ref_stock=4723 ref_tile0=4711 ref_tile50=4761 | 25s
+N=  4096 K=  4096 M= 16384 | vllm_nvfp4=4430 vllm_fq0=4864 vllm_fq50=4871 ref_stock=4846 ref_tile0=4809 ref_tile50=4831 | 27s
+N= 16384 K=  2048 M=    16 | vllm_nvfp4=148 vllm_fq0=153 vllm_fq50=153 ref_stock=168 ref_tile0=157 ref_tile50=157 | 8s
+N= 16384 K=  2048 M=   128 | vllm_nvfp4=919 vllm_fq0=924 vllm_fq50=921 ref_stock=1219 ref_tile0=1193 ref_tile50=1191 | 8s
+N= 16384 K=  2048 M=   512 | vllm_nvfp4=2862 vllm_fq0=3395 vllm_fq50=3394 ref_stock=3864 ref_tile0=3844 ref_tile50=3839 | 10s
+N= 16384 K=  2048 M=  2048 | vllm_nvfp4=3658 vllm_fq0=4022 vllm_fq50=4032 ref_stock=4092 ref_tile0=4043 ref_tile50=4054 | 20s
+N= 16384 K=  2048 M=  8192 | vllm_nvfp4=3900 vllm_fq0=4340 vllm_fq50=4344 ref_stock=4321 ref_tile0=4273 ref_tile50=4296 | 27s
+N= 16384 K=  2048 M= 16384 | vllm_nvfp4=3984 vllm_fq0=4462 vllm_fq50=4475 ref_stock=4377 ref_tile0=4316 ref_tile50=4332 | 27s
+N=  8192 K=  8192 M=    16 | vllm_nvfp4=152 vllm_fq0=157 vllm_fq50=156 ref_stock=184 ref_tile0=179 ref_tile50=179 | 12s
+N=  8192 K=  8192 M=   128 | vllm_nvfp4=1179 vllm_fq0=1281 vllm_fq50=1286 ref_stock=1434 ref_tile0=1405 ref_tile50=1406 | 12s
+N=  8192 K=  8192 M=   512 | vllm_nvfp4=4106 vllm_fq0=4759 vllm_fq50=4811 ref_stock=4963 ref_tile0=4870 ref_tile50=4882 | 13s
+N=  8192 K=  8192 M=  2048 | vllm_nvfp4=4382 vllm_fq0=4872 vllm_fq50=4890 ref_stock=5024 ref_tile0=4995 ref_tile50=5016 | 25s
+N=  8192 K=  8192 M=  8192 | vllm_nvfp4=4849 vllm_fq0=5308 vllm_fq50=5336 ref_stock=5219 ref_tile0=5211 ref_tile50=5212 | 27s
+N=  8192 K=  8192 M= 16384 | vllm_nvfp4=4961 vllm_fq0=5370 vllm_fq50=5403 ref_stock=5278 ref_tile0=5217 ref_tile50=5265 | 27s
+N= 24576 K=  4096 M=    16 | vllm_nvfp4=166 vllm_fq0=168 vllm_fq50=168 ref_stock=205 ref_tile0=196 ref_tile50=196 | 15s
+N= 24576 K=  4096 M=   128 | vllm_nvfp4=1484 vllm_fq0=1531 vllm_fq50=1532 ref_stock=1670 ref_tile0=1658 ref_tile50=1658 | 14s
+N= 24576 K=  4096 M=   512 | vllm_nvfp4=3590 vllm_fq0=4263 vllm_fq50=4269 ref_stock=4527 ref_tile0=4533 ref_tile50=4542 | 18s
+N= 24576 K=  4096 M=  2048 | vllm_nvfp4=3941 vllm_fq0=4412 vllm_fq50=4448 ref_stock=4417 ref_tile0=4305 ref_tile50=4329 | 27s
+N= 24576 K=  4096 M=  8192 | vllm_nvfp4=4572 vllm_fq0=5043 vllm_fq50=5063 ref_stock=4970 ref_tile0=4929 ref_tile50=4942 | 27s
+N= 24576 K=  4096 M= 16384 | vllm_nvfp4=4534 vllm_fq0=4954 vllm_fq50=4969 ref_stock=4862 ref_tile0=4825 ref_tile50=4847 | 27s
+N= 14336 K= 12288 M=    16 | vllm_nvfp4=197 vllm_fq0=197 vllm_fq50=196 ref_stock=222 ref_tile0=220 ref_tile50=220 | 20s
+N= 14336 K= 12288 M=   128 | vllm_nvfp4=1283 vllm_fq0=1328 vllm_fq50=1314 ref_stock=1822 ref_tile0=1803 ref_tile50=1801 | 20s
+N= 14336 K= 12288 M=   512 | vllm_nvfp4=3341 vllm_fq0=3844 vllm_fq50=3856 ref_stock=3916 ref_tile0=3929 ref_tile50=3932 | 24s
+N= 14336 K= 12288 M=  2048 | vllm_nvfp4=4609 vllm_fq0=5178 vllm_fq50=5194 ref_stock=5210 ref_tile0=5207 ref_tile50=5206 | 27s
+N= 14336 K= 12288 M=  8192 | vllm_nvfp4=4559 vllm_fq0=5149 vllm_fq50=5193 ref_stock=5201 ref_tile0=5162 ref_tile50=5175 | 27s
+N= 14336 K= 12288 M= 16384 | vllm_nvfp4=3842 vllm_fq0=4312 vllm_fq50=4317 ref_stock=4731 ref_tile0=4721 ref_tile50=4734 | 27s
+N= 18432 K= 16384 M=    16 | vllm_nvfp4=222 vllm_fq0=221 vllm_fq50=221 ref_stock=255 ref_tile0=253 ref_tile50=253 | 23s
+N= 18432 K= 16384 M=   128 | vllm_nvfp4=1455 vllm_fq0=1574 vllm_fq50=1574 ref_stock=1935 ref_tile0=1926 ref_tile50=1930 | 25s
+N= 18432 K= 16384 M=   512 | vllm_nvfp4=3881 vllm_fq0=4380 vllm_fq50=4402 ref_stock=4476 ref_tile0=4457 ref_tile50=4479 | 26s
+N= 18432 K= 16384 M=  2048 | vllm_nvfp4=4648 vllm_fq0=5287 vllm_fq50=5317 ref_stock=5268 ref_tile0=5263 ref_tile50=5291 | 27s
+N= 18432 K= 16384 M=  8192 | vllm_nvfp4=4280 vllm_fq0=4797 vllm_fq50=4814 ref_stock=4856 ref_tile0=4850 ref_tile50=4934 | 27s
+N= 18432 K= 16384 M= 16384 | vllm_nvfp4=3820 vllm_fq0=4196 vllm_fq50=4211 ref_stock=4689 ref_tile0=4664 ref_tile50=4679 | 27s
+N= 16384 K= 53248 M=    16 | vllm_nvfp4=216 vllm_fq0=214 vllm_fq50=214 ref_stock=242 ref_tile0=241 ref_tile50=242 | 27s
+N= 16384 K= 53248 M=   128 | vllm_nvfp4=1342 vllm_fq0=1347 vllm_fq50=1335 ref_stock=1873 ref_tile0=1891 ref_tile50=1919 | 28s
+N= 16384 K= 53248 M=   512 | vllm_nvfp4=3883 vllm_fq0=4436 vllm_fq50=4455 ref_stock=4481 ref_tile0=4466 ref_tile50=4466 | 27s
+N= 16384 K= 53248 M=  2048 | vllm_nvfp4=4626 vllm_fq0=5237 vllm_fq50=5247 ref_stock=5214 ref_tile0=5205 ref_tile50=5217 | 27s
+N= 16384 K= 53248 M=  8192 | vllm_nvfp4=4368 vllm_fq0=4599 vllm_fq50=4608 ref_stock=4840 ref_tile0=4822 ref_tile50=4835 | 28s
+N= 16384 K= 53248 M= 16384 | vllm_nvfp4=3759 vllm_fq0=4144 vllm_fq50=4158 ref_stock=4779 ref_tile0=4767 ref_tile50=4772 | 28s
+=== sweep done

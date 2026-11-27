@@ -1,0 +1,864 @@
+{"n": 3072, "k": 2048, "m": 16, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.004681087219509105, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16, "round": 0, "kernel": "vllm_fq0", "ms": 0.004740513911863573, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16, "round": 0, "kernel": "vllm_fq50", "ms": 0.004766580175969745, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16, "round": 0, "kernel": "ref_stock", "ms": 0.005031443155284848, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16, "round": 0, "kernel": "ref_tile0", "ms": 0.00526921362923778, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16, "round": 0, "kernel": "ref_tile50", "ms": 0.005286309269430277, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16, "round": 1, "kernel": "vllm_fq0", "ms": 0.004740155165352267, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16, "round": 1, "kernel": "vllm_fq50", "ms": 0.004766070205746716, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16, "round": 1, "kernel": "ref_stock", "ms": 0.005031698241556991, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16, "round": 1, "kernel": "ref_tile0", "ms": 0.005296086359261728, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16, "round": 1, "kernel": "ref_tile50", "ms": 0.005312772874490055, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.004919526489455551, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16, "round": 2, "kernel": "vllm_fq50", "ms": 0.004766623179117838, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16, "round": 2, "kernel": "ref_stock", "ms": 0.005059225489180517, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16, "round": 2, "kernel": "ref_tile0", "ms": 0.005296253429529401, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16, "round": 2, "kernel": "ref_tile50", "ms": 0.0053147143178620395, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.004920666002920257, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16, "round": 2, "kernel": "vllm_fq0", "ms": 0.0047633580510229485, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 128, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.004807219397922788, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 128, "round": 0, "kernel": "vllm_fq0", "ms": 0.004610462470992171, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 128, "round": 0, "kernel": "vllm_fq50", "ms": 0.004619608156285916, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 128, "round": 0, "kernel": "ref_stock", "ms": 0.005324239957734558, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 128, "round": 0, "kernel": "ref_tile0", "ms": 0.005548142803982465, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 128, "round": 0, "kernel": "ref_tile50", "ms": 0.005569112519309771, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 128, "round": 1, "kernel": "vllm_fq0", "ms": 0.00461283804135402, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 128, "round": 1, "kernel": "vllm_fq50", "ms": 0.0046234459063819715, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 128, "round": 1, "kernel": "ref_stock", "ms": 0.0053223151540194615, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 128, "round": 1, "kernel": "ref_tile0", "ms": 0.005547994694710474, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 128, "round": 1, "kernel": "ref_tile50", "ms": 0.005569121163253159, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 128, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.004824090424135589, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 128, "round": 2, "kernel": "vllm_fq50", "ms": 0.004620067729010876, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 128, "round": 2, "kernel": "ref_stock", "ms": 0.005318554827843059, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 128, "round": 2, "kernel": "ref_tile0", "ms": 0.005553569911354294, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 128, "round": 2, "kernel": "ref_tile50", "ms": 0.0055737878651172905, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 128, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.004822602040791591, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 128, "round": 2, "kernel": "vllm_fq0", "ms": 0.004611481890592241, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 512, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.007509715934619911, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 512, "round": 0, "kernel": "vllm_fq0", "ms": 0.0064173807209435526, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 512, "round": 0, "kernel": "vllm_fq50", "ms": 0.0064294032840301035, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 512, "round": 0, "kernel": "ref_stock", "ms": 0.005539126531633147, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 512, "round": 0, "kernel": "ref_tile0", "ms": 0.005794340267403865, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 512, "round": 0, "kernel": "ref_tile50", "ms": 0.005816585804612218, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 512, "round": 1, "kernel": "vllm_fq0", "ms": 0.006419429080152085, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 512, "round": 1, "kernel": "vllm_fq50", "ms": 0.006425595220363009, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 512, "round": 1, "kernel": "ref_stock", "ms": 0.005538735006078831, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 512, "round": 1, "kernel": "ref_tile0", "ms": 0.0057937959102204225, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 512, "round": 1, "kernel": "ref_tile50", "ms": 0.0058156022568636835, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 512, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.0075087365755853305, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 512, "round": 2, "kernel": "vllm_fq50", "ms": 0.006428381464228527, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 512, "round": 2, "kernel": "ref_stock", "ms": 0.005538855412209681, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 512, "round": 2, "kernel": "ref_tile0", "ms": 0.005793971400107107, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 512, "round": 2, "kernel": "ref_tile50", "ms": 0.005815971248541816, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 512, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.007512258675457268, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 512, "round": 2, "kernel": "vllm_fq0", "ms": 0.006415233100748565, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 2048, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.011655459186541529, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 2048, "round": 0, "kernel": "vllm_fq0", "ms": 0.0098792210027769, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 2048, "round": 0, "kernel": "vllm_fq50", "ms": 0.009880670687047448, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 2048, "round": 0, "kernel": "ref_stock", "ms": 0.008403702529569297, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 2048, "round": 0, "kernel": "ref_tile0", "ms": 0.008638686145881886, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 2048, "round": 0, "kernel": "ref_tile50", "ms": 0.008598523783560437, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 2048, "round": 1, "kernel": "vllm_fq0", "ms": 0.009888555954606235, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 2048, "round": 1, "kernel": "vllm_fq50", "ms": 0.00989076849418482, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 2048, "round": 1, "kernel": "ref_stock", "ms": 0.008405814056355322, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 2048, "round": 1, "kernel": "ref_tile0", "ms": 0.008632683179734237, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 2048, "round": 1, "kernel": "ref_tile50", "ms": 0.008600063878304875, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 2048, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.01168981864715117, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 2048, "round": 2, "kernel": "vllm_fq50", "ms": 0.009896623073637895, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 2048, "round": 2, "kernel": "ref_stock", "ms": 0.008408176104682221, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 2048, "round": 2, "kernel": "ref_tile0", "ms": 0.008692270903554561, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 2048, "round": 2, "kernel": "ref_tile50", "ms": 0.00862447080226569, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 2048, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.011695250377150029, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 2048, "round": 2, "kernel": "vllm_fq0", "ms": 0.009897920277971275, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 8192, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.027152441592809336, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 8192, "round": 0, "kernel": "vllm_fq0", "ms": 0.024911182611691774, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 8192, "round": 0, "kernel": "vllm_fq50", "ms": 0.024196427147667687, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 8192, "round": 0, "kernel": "ref_stock", "ms": 0.02392915647587688, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 8192, "round": 0, "kernel": "ref_tile0", "ms": 0.024348807812026228, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 8192, "round": 0, "kernel": "ref_tile50", "ms": 0.024205398636124545, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 8192, "round": 1, "kernel": "vllm_fq0", "ms": 0.024229673038829457, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 8192, "round": 1, "kernel": "vllm_fq50", "ms": 0.024202789386980242, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 8192, "round": 1, "kernel": "ref_stock", "ms": 0.023831910235638874, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 8192, "round": 1, "kernel": "ref_tile0", "ms": 0.024409956939040633, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 8192, "round": 1, "kernel": "ref_tile50", "ms": 0.024180375514361856, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 8192, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.026942398485334418, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 8192, "round": 2, "kernel": "vllm_fq50", "ms": 0.02423687534785208, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 8192, "round": 2, "kernel": "ref_stock", "ms": 0.023832080879714605, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 8192, "round": 2, "kernel": "ref_tile0", "ms": 0.024364197435531455, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 8192, "round": 2, "kernel": "ref_tile50", "ms": 0.02422478628813883, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 8192, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.02688643660622983, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 8192, "round": 2, "kernel": "vllm_fq0", "ms": 0.024136511981487273, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16384, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.05661014264530312, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16384, "round": 0, "kernel": "vllm_fq0", "ms": 0.05067078148884408, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16384, "round": 0, "kernel": "vllm_fq50", "ms": 0.05052498142065951, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16384, "round": 0, "kernel": "ref_stock", "ms": 0.04979181728287846, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16384, "round": 0, "kernel": "ref_tile0", "ms": 0.05040415845639669, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16384, "round": 0, "kernel": "ref_tile50", "ms": 0.05029309710995005, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16384, "round": 1, "kernel": "vllm_fq0", "ms": 0.050760070613909594, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16384, "round": 1, "kernel": "vllm_fq50", "ms": 0.05054761999198154, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16384, "round": 1, "kernel": "ref_stock", "ms": 0.04992156144297759, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16384, "round": 1, "kernel": "ref_tile0", "ms": 0.05043061295447991, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16384, "round": 1, "kernel": "ref_tile50", "ms": 0.0503370602136806, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16384, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.05669158668700007, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16384, "round": 2, "kernel": "vllm_fq50", "ms": 0.0499401052809417, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16384, "round": 2, "kernel": "ref_stock", "ms": 0.04918979217647125, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16384, "round": 2, "kernel": "ref_tile0", "ms": 0.04987881189677695, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16384, "round": 2, "kernel": "ref_tile50", "ms": 0.04985750538474498, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16384, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.05618980598035966, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 3072, "k": 2048, "m": 16384, "round": 2, "kernel": "vllm_fq0", "ms": 0.05008537611311224, "users": ["Llama-3.2-1B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.0059581405935231705, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16, "round": 0, "kernel": "vllm_fq0", "ms": 0.005891432810450774, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16, "round": 0, "kernel": "vllm_fq50", "ms": 0.005889134448871278, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16, "round": 0, "kernel": "ref_stock", "ms": 0.006682515469169097, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16, "round": 0, "kernel": "ref_tile0", "ms": 0.006926655850124192, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16, "round": 0, "kernel": "ref_tile50", "ms": 0.006925016027839015, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16, "round": 1, "kernel": "vllm_fq0", "ms": 0.005889745035033296, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16, "round": 1, "kernel": "vllm_fq50", "ms": 0.005888601069518447, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16, "round": 1, "kernel": "ref_stock", "ms": 0.006682965828362226, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16, "round": 1, "kernel": "ref_tile0", "ms": 0.006926240629257747, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16, "round": 1, "kernel": "ref_tile50", "ms": 0.006925730056058838, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.005977050041378775, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16, "round": 2, "kernel": "vllm_fq50", "ms": 0.005887399092964504, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16, "round": 2, "kernel": "ref_stock", "ms": 0.006681422513206647, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16, "round": 2, "kernel": "ref_tile0", "ms": 0.006926233273825882, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16, "round": 2, "kernel": "ref_tile50", "ms": 0.006925196802791175, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.005977049852028871, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16, "round": 2, "kernel": "vllm_fq0", "ms": 0.005888345871446944, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 128, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.007179625456947149, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 128, "round": 0, "kernel": "vllm_fq0", "ms": 0.0067514090874176425, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 128, "round": 0, "kernel": "vllm_fq50", "ms": 0.006734718664039953, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 128, "round": 0, "kernel": "ref_stock", "ms": 0.00692072119778708, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 128, "round": 0, "kernel": "ref_tile0", "ms": 0.007186127404568134, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 128, "round": 0, "kernel": "ref_tile50", "ms": 0.007185915279802314, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 128, "round": 1, "kernel": "vllm_fq0", "ms": 0.006755582133851173, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 128, "round": 1, "kernel": "vllm_fq50", "ms": 0.006740049882368608, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 128, "round": 1, "kernel": "ref_stock", "ms": 0.006928668346047936, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 128, "round": 1, "kernel": "ref_tile0", "ms": 0.007192455897337708, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 128, "round": 1, "kernel": "ref_tile50", "ms": 0.0071920054767761355, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 128, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.007165021568035678, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 128, "round": 2, "kernel": "vllm_fq50", "ms": 0.00674337759424522, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 128, "round": 2, "kernel": "ref_stock", "ms": 0.006928935003439057, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 128, "round": 2, "kernel": "ref_tile0", "ms": 0.007192427371894927, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 128, "round": 2, "kernel": "ref_tile50", "ms": 0.0071924187593367, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 128, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.00718695312630829, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 128, "round": 2, "kernel": "vllm_fq0", "ms": 0.006761495853827251, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 512, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.009801476130271918, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 512, "round": 0, "kernel": "vllm_fq0", "ms": 0.008387198729544692, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 512, "round": 0, "kernel": "vllm_fq50", "ms": 0.008382100913360828, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 512, "round": 0, "kernel": "ref_stock", "ms": 0.007318978635673849, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 512, "round": 0, "kernel": "ref_tile0", "ms": 0.007578121223696902, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 512, "round": 0, "kernel": "ref_tile50", "ms": 0.007567546420502709, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 512, "round": 1, "kernel": "vllm_fq0", "ms": 0.008384290071201164, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 512, "round": 1, "kernel": "vllm_fq50", "ms": 0.008385670812506425, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 512, "round": 1, "kernel": "ref_stock", "ms": 0.0073122827063629645, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 512, "round": 1, "kernel": "ref_tile0", "ms": 0.007579323159629031, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 512, "round": 1, "kernel": "ref_tile50", "ms": 0.007567345244425778, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 512, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.009797287508234866, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 512, "round": 2, "kernel": "vllm_fq50", "ms": 0.008384752647340097, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 512, "round": 2, "kernel": "ref_stock", "ms": 0.0073063953163190355, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 512, "round": 2, "kernel": "ref_tile0", "ms": 0.0075802603849263045, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 512, "round": 2, "kernel": "ref_tile50", "ms": 0.007567224882890923, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 512, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.009796157132483128, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 512, "round": 2, "kernel": "vllm_fq0", "ms": 0.00838173448535264, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 2048, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.016043184540322095, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 2048, "round": 0, "kernel": "vllm_fq0", "ms": 0.015012290382311125, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 2048, "round": 0, "kernel": "vllm_fq50", "ms": 0.014966437202727723, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 2048, "round": 0, "kernel": "ref_stock", "ms": 0.01416350694673846, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 2048, "round": 0, "kernel": "ref_tile0", "ms": 0.014315926678501583, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 2048, "round": 0, "kernel": "ref_tile50", "ms": 0.01429900401842681, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 2048, "round": 1, "kernel": "vllm_fq0", "ms": 0.014622929796934568, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 2048, "round": 1, "kernel": "vllm_fq50", "ms": 0.014630385510980304, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 2048, "round": 1, "kernel": "ref_stock", "ms": 0.014176265896694365, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 2048, "round": 1, "kernel": "ref_tile0", "ms": 0.014300231715195053, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 2048, "round": 1, "kernel": "ref_tile50", "ms": 0.014270687647112664, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 2048, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.01581473248169036, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 2048, "round": 2, "kernel": "vllm_fq50", "ms": 0.014564714261463711, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 2048, "round": 2, "kernel": "ref_stock", "ms": 0.014169691151840047, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 2048, "round": 2, "kernel": "ref_tile0", "ms": 0.014347178714307896, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 2048, "round": 2, "kernel": "ref_tile50", "ms": 0.014320615323993424, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 2048, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.015812432599400808, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 2048, "round": 2, "kernel": "vllm_fq0", "ms": 0.01467953077393946, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 8192, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.06354169505294702, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 8192, "round": 0, "kernel": "vllm_fq0", "ms": 0.057232606725109214, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 8192, "round": 0, "kernel": "vllm_fq50", "ms": 0.05726733371810432, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 8192, "round": 0, "kernel": "ref_stock", "ms": 0.05763190770855932, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 8192, "round": 0, "kernel": "ref_tile0", "ms": 0.058176871588666565, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 8192, "round": 0, "kernel": "ref_tile50", "ms": 0.05810758012620132, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 8192, "round": 1, "kernel": "vllm_fq0", "ms": 0.057365363806336375, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 8192, "round": 1, "kernel": "vllm_fq50", "ms": 0.05735127646897277, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 8192, "round": 1, "kernel": "ref_stock", "ms": 0.05752623054093714, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 8192, "round": 1, "kernel": "ref_tile0", "ms": 0.05817864186223141, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 8192, "round": 1, "kernel": "ref_tile50", "ms": 0.05793149667828741, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 8192, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.06329648568218885, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 8192, "round": 2, "kernel": "vllm_fq50", "ms": 0.05712076107037469, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 8192, "round": 2, "kernel": "ref_stock", "ms": 0.057824594970888925, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 8192, "round": 2, "kernel": "ref_tile0", "ms": 0.05827966699459283, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 8192, "round": 2, "kernel": "ref_tile50", "ms": 0.058106932601308434, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 8192, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.06319029397804644, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 8192, "round": 2, "kernel": "vllm_fq0", "ms": 0.05729804054043647, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16384, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.12349106304037635, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16384, "round": 0, "kernel": "vllm_fq0", "ms": 0.11279082976638402, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16384, "round": 0, "kernel": "vllm_fq50", "ms": 0.11261624390504738, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16384, "round": 0, "kernel": "ref_stock", "ms": 0.11383616129557292, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16384, "round": 0, "kernel": "ref_tile0", "ms": 0.11491958508912589, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16384, "round": 0, "kernel": "ref_tile50", "ms": 0.11424613558630428, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16384, "round": 1, "kernel": "vllm_fq0", "ms": 0.11280139212690422, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16384, "round": 1, "kernel": "vllm_fq50", "ms": 0.11275951864216963, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16384, "round": 1, "kernel": "ref_stock", "ms": 0.11367815741973276, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16384, "round": 1, "kernel": "ref_tile0", "ms": 0.11406830053010056, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16384, "round": 1, "kernel": "ref_tile50", "ms": 0.1136433172337103, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16384, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.12260158405968205, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16384, "round": 2, "kernel": "vllm_fq50", "ms": 0.11133027010677264, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16384, "round": 2, "kernel": "ref_stock", "ms": 0.11301022674400768, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16384, "round": 2, "kernel": "ref_tile0", "ms": 0.11392359232041675, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16384, "round": 2, "kernel": "ref_tile50", "ms": 0.11367627194053248, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16384, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.12219748177847542, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 4608, "k": 3584, "m": 16384, "round": 2, "kernel": "vllm_fq0", "ms": 0.11218108197282886, "users": ["Qwen2.5-7B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.007074259551846313, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16, "round": 0, "kernel": "vllm_fq0", "ms": 0.006347034611346591, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16, "round": 0, "kernel": "vllm_fq50", "ms": 0.006384706391930317, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16, "round": 0, "kernel": "ref_stock", "ms": 0.007282372353041544, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16, "round": 0, "kernel": "ref_tile0", "ms": 0.007527978800200886, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16, "round": 0, "kernel": "ref_tile50", "ms": 0.0075406660965833625, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16, "round": 1, "kernel": "vllm_fq0", "ms": 0.006349171615961029, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16, "round": 1, "kernel": "vllm_fq50", "ms": 0.006378087461366991, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16, "round": 1, "kernel": "ref_stock", "ms": 0.007280302413722925, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16, "round": 1, "kernel": "ref_tile0", "ms": 0.007526661705335381, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16, "round": 1, "kernel": "ref_tile50", "ms": 0.007541609651014642, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.007046168827148805, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16, "round": 2, "kernel": "vllm_fq50", "ms": 0.0063760749534715055, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16, "round": 2, "kernel": "ref_stock", "ms": 0.007280400553007592, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16, "round": 2, "kernel": "ref_tile0", "ms": 0.007527175786166058, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16, "round": 2, "kernel": "ref_tile50", "ms": 0.007537550100979815, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.007047799023442299, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16, "round": 2, "kernel": "vllm_fq0", "ms": 0.006342748497850974, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 128, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.008111928694346952, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 128, "round": 0, "kernel": "vllm_fq0", "ms": 0.007554047693845085, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 128, "round": 0, "kernel": "vllm_fq50", "ms": 0.007556587003926739, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 128, "round": 0, "kernel": "ref_stock", "ms": 0.007563727128550616, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 128, "round": 0, "kernel": "ref_tile0", "ms": 0.00781267568044276, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 128, "round": 0, "kernel": "ref_tile50", "ms": 0.007817923410858777, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 128, "round": 1, "kernel": "vllm_fq0", "ms": 0.007551693285777223, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 128, "round": 1, "kernel": "vllm_fq50", "ms": 0.007552506317438408, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 128, "round": 1, "kernel": "ref_stock", "ms": 0.007563099645933034, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 128, "round": 1, "kernel": "ref_tile0", "ms": 0.007823943045527741, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 128, "round": 1, "kernel": "ref_tile50", "ms": 0.007829859834680035, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 128, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.008113629782377785, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 128, "round": 2, "kernel": "vllm_fq50", "ms": 0.007565551697239898, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 128, "round": 2, "kernel": "ref_stock", "ms": 0.007568215380573543, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 128, "round": 2, "kernel": "ref_tile0", "ms": 0.007814840430824446, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 128, "round": 2, "kernel": "ref_tile50", "ms": 0.007821253335114384, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 128, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.00811135723286215, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 128, "round": 2, "kernel": "vllm_fq0", "ms": 0.007555779956635975, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 512, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.010924053781897251, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 512, "round": 0, "kernel": "vllm_fq0", "ms": 0.009234278547553782, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 512, "round": 0, "kernel": "vllm_fq50", "ms": 0.009203429385067626, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 512, "round": 0, "kernel": "ref_stock", "ms": 0.009048824726348163, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 512, "round": 0, "kernel": "ref_tile0", "ms": 0.009541141189857362, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 512, "round": 0, "kernel": "ref_tile50", "ms": 0.00954654321124658, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 512, "round": 1, "kernel": "vllm_fq0", "ms": 0.009190029488199839, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 512, "round": 1, "kernel": "vllm_fq50", "ms": 0.009204162175247603, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 512, "round": 1, "kernel": "ref_stock", "ms": 0.009046367011308808, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 512, "round": 1, "kernel": "ref_tile0", "ms": 0.009528177934096552, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 512, "round": 1, "kernel": "ref_tile50", "ms": 0.009538828154052364, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 512, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.010850227857406282, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 512, "round": 2, "kernel": "vllm_fq50", "ms": 0.009193947402988494, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 512, "round": 2, "kernel": "ref_stock", "ms": 0.009077288693763, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 512, "round": 2, "kernel": "ref_tile0", "ms": 0.009541661081468882, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 512, "round": 2, "kernel": "ref_tile50", "ms": 0.009541802669703989, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 512, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.010846687223152466, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 512, "round": 2, "kernel": "vllm_fq0", "ms": 0.009189572319926986, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 2048, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.02380976034058728, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 2048, "round": 0, "kernel": "vllm_fq0", "ms": 0.022784720669995557, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 2048, "round": 0, "kernel": "vllm_fq50", "ms": 0.02267778647831909, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 2048, "round": 0, "kernel": "ref_stock", "ms": 0.02195456174543571, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 2048, "round": 0, "kernel": "ref_tile0", "ms": 0.021893747785348326, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 2048, "round": 0, "kernel": "ref_tile50", "ms": 0.021734049699319705, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 2048, "round": 1, "kernel": "vllm_fq0", "ms": 0.022692090794702684, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 2048, "round": 1, "kernel": "vllm_fq50", "ms": 0.022686251117984307, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 2048, "round": 1, "kernel": "ref_stock", "ms": 0.02173265570315019, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 2048, "round": 1, "kernel": "ref_tile0", "ms": 0.021834635015751638, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 2048, "round": 1, "kernel": "ref_tile50", "ms": 0.02185607824865507, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 2048, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.02364634223114412, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 2048, "round": 2, "kernel": "vllm_fq50", "ms": 0.022672352954008733, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 2048, "round": 2, "kernel": "ref_stock", "ms": 0.021741624153141237, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 2048, "round": 2, "kernel": "ref_tile0", "ms": 0.02204749447531079, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 2048, "round": 2, "kernel": "ref_tile50", "ms": 0.02186165805380199, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 2048, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.023651857813913192, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 2048, "round": 2, "kernel": "vllm_fq0", "ms": 0.022699531279961476, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 8192, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.09217198689778645, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 8192, "round": 0, "kernel": "vllm_fq0", "ms": 0.08511273719404386, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 8192, "round": 0, "kernel": "vllm_fq50", "ms": 0.08482442901555057, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 8192, "round": 0, "kernel": "ref_stock", "ms": 0.08565691846204498, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 8192, "round": 0, "kernel": "ref_tile0", "ms": 0.08634735253701459, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 8192, "round": 0, "kernel": "ref_tile50", "ms": 0.08590850830078126, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 8192, "round": 1, "kernel": "vllm_fq0", "ms": 0.08510095844444245, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 8192, "round": 1, "kernel": "vllm_fq50", "ms": 0.0843048526201876, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 8192, "round": 1, "kernel": "ref_stock", "ms": 0.08553510492893879, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 8192, "round": 1, "kernel": "ref_tile0", "ms": 0.08610911154124062, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 8192, "round": 1, "kernel": "ref_tile50", "ms": 0.08595270907144412, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 8192, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.09166269323576637, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 8192, "round": 2, "kernel": "vllm_fq50", "ms": 0.08434120483054965, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 8192, "round": 2, "kernel": "ref_stock", "ms": 0.085289168371575, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 8192, "round": 2, "kernel": "ref_tile0", "ms": 0.08619777833481015, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 8192, "round": 2, "kernel": "ref_tile50", "ms": 0.08565754609949448, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 8192, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.0919322924474023, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 8192, "round": 2, "kernel": "vllm_fq0", "ms": 0.08479819986614642, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16384, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.18049253301417573, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16384, "round": 0, "kernel": "vllm_fq0", "ms": 0.1650001215863866, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16384, "round": 0, "kernel": "vllm_fq50", "ms": 0.16440806514770648, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16384, "round": 0, "kernel": "ref_stock", "ms": 0.1676907942030165, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16384, "round": 0, "kernel": "ref_tile0", "ms": 0.1686748723874147, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16384, "round": 0, "kernel": "ref_tile50", "ms": 0.16795475406733823, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16384, "round": 1, "kernel": "vllm_fq0", "ms": 0.1651477026283194, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16384, "round": 1, "kernel": "vllm_fq50", "ms": 0.16447241671450502, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16384, "round": 1, "kernel": "ref_stock", "ms": 0.16750435501403133, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16384, "round": 1, "kernel": "ref_tile0", "ms": 0.16799182191901252, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16384, "round": 1, "kernel": "ref_tile50", "ms": 0.16695375311864566, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16384, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.1797674293192024, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16384, "round": 2, "kernel": "vllm_fq50", "ms": 0.1633323752279931, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16384, "round": 2, "kernel": "ref_stock", "ms": 0.16671746094843576, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16384, "round": 2, "kernel": "ref_tile0", "ms": 0.16779626429766076, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16384, "round": 2, "kernel": "ref_tile50", "ms": 0.16692728539035745, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16384, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.17971666709996748, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 6144, "k": 4096, "m": 16384, "round": 2, "kernel": "vllm_fq0", "ms": 0.164752866615842, "users": ["Llama-3.1-8B qkv_proj", "Qwen3-8B qkv_proj"]}
+{"n": 4096, "k": 12288, "m": 16, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.01169139241817527, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16, "round": 0, "kernel": "vllm_fq0", "ms": 0.01225068533746091, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16, "round": 0, "kernel": "vllm_fq50", "ms": 0.01225084520652718, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16, "round": 0, "kernel": "ref_stock", "ms": 0.015714596348542977, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16, "round": 0, "kernel": "ref_tile0", "ms": 0.016015061470810048, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16, "round": 0, "kernel": "ref_tile50", "ms": 0.016004574224815604, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16, "round": 1, "kernel": "vllm_fq0", "ms": 0.012250470070943344, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16, "round": 1, "kernel": "vllm_fq50", "ms": 0.012250015939886918, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16, "round": 1, "kernel": "ref_stock", "ms": 0.015714321984504523, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16, "round": 1, "kernel": "ref_tile0", "ms": 0.016015510163520423, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16, "round": 1, "kernel": "ref_tile50", "ms": 0.016005718346798058, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.01170101983413349, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16, "round": 2, "kernel": "vllm_fq50", "ms": 0.012248984177300182, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16, "round": 2, "kernel": "ref_stock", "ms": 0.015714260082715578, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16, "round": 2, "kernel": "ref_tile0", "ms": 0.016018453877975417, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16, "round": 2, "kernel": "ref_tile50", "ms": 0.016005875531068366, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.011701413054964437, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16, "round": 2, "kernel": "vllm_fq0", "ms": 0.012249229151174563, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 128, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.012796914682173465, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 128, "round": 0, "kernel": "vllm_fq0", "ms": 0.012456508699956712, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 128, "round": 0, "kernel": "vllm_fq50", "ms": 0.012458420540522604, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 128, "round": 0, "kernel": "ref_stock", "ms": 0.015984415252823635, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 128, "round": 0, "kernel": "ref_tile0", "ms": 0.01629772277539997, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 128, "round": 0, "kernel": "ref_tile50", "ms": 0.016293412401696603, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 128, "round": 1, "kernel": "vllm_fq0", "ms": 0.0124489841007051, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 128, "round": 1, "kernel": "vllm_fq50", "ms": 0.012450270844365348, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 128, "round": 1, "kernel": "ref_stock", "ms": 0.01599300615840112, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 128, "round": 1, "kernel": "ref_tile0", "ms": 0.01628684110951792, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 128, "round": 1, "kernel": "ref_tile50", "ms": 0.01628252754122505, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 128, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.012800052872775115, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 128, "round": 2, "kernel": "vllm_fq50", "ms": 0.012440323874754659, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 128, "round": 2, "kernel": "ref_stock", "ms": 0.016000227648665596, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 128, "round": 2, "kernel": "ref_tile0", "ms": 0.016285683474011534, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 128, "round": 2, "kernel": "ref_tile50", "ms": 0.01628222095957369, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 128, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.012795460067901963, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 128, "round": 2, "kernel": "vllm_fq0", "ms": 0.012454409048376806, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 512, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.018922157565615487, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 512, "round": 0, "kernel": "vllm_fq0", "ms": 0.017423045262008302, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 512, "round": 0, "kernel": "vllm_fq50", "ms": 0.017442510742866926, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 512, "round": 0, "kernel": "ref_stock", "ms": 0.016524176264054342, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 512, "round": 0, "kernel": "ref_tile0", "ms": 0.016775215896905636, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 512, "round": 0, "kernel": "ref_tile50", "ms": 0.016772344866990852, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 512, "round": 1, "kernel": "vllm_fq0", "ms": 0.01742470366481677, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 512, "round": 1, "kernel": "vllm_fq50", "ms": 0.017435519333058744, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 512, "round": 1, "kernel": "ref_stock", "ms": 0.016507320547462408, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 512, "round": 1, "kernel": "ref_tile0", "ms": 0.016814953782692633, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 512, "round": 1, "kernel": "ref_tile50", "ms": 0.016698846353130216, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 512, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.01882982398524429, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 512, "round": 2, "kernel": "vllm_fq50", "ms": 0.01734883274850258, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 512, "round": 2, "kernel": "ref_stock", "ms": 0.0164231438760018, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 512, "round": 2, "kernel": "ref_tile0", "ms": 0.01670448539348749, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 512, "round": 2, "kernel": "ref_tile50", "ms": 0.01669433259279189, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 512, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.018824038135884045, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 512, "round": 2, "kernel": "vllm_fq0", "ms": 0.017344574527886077, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 2048, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.04388627274469896, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 2048, "round": 0, "kernel": "vllm_fq0", "ms": 0.040902770636107096, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 2048, "round": 0, "kernel": "vllm_fq50", "ms": 0.04062919860644687, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 2048, "round": 0, "kernel": "ref_stock", "ms": 0.03913376991687813, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 2048, "round": 0, "kernel": "ref_tile0", "ms": 0.03905033831247977, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 2048, "round": 0, "kernel": "ref_tile50", "ms": 0.03897852414505072, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 2048, "round": 1, "kernel": "vllm_fq0", "ms": 0.04061890310711331, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 2048, "round": 1, "kernel": "vllm_fq50", "ms": 0.04044327543353808, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 2048, "round": 1, "kernel": "ref_stock", "ms": 0.03918260204634477, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 2048, "round": 1, "kernel": "ref_tile0", "ms": 0.03916370080956279, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 2048, "round": 1, "kernel": "ref_tile50", "ms": 0.03899704937367712, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 2048, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.043508679697898, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 2048, "round": 2, "kernel": "vllm_fq50", "ms": 0.04060646169283594, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 2048, "round": 2, "kernel": "ref_stock", "ms": 0.039237112879363115, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 2048, "round": 2, "kernel": "ref_tile0", "ms": 0.039267854022897314, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 2048, "round": 2, "kernel": "ref_tile50", "ms": 0.03895283563626034, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 2048, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.04368914374684217, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 2048, "round": 2, "kernel": "vllm_fq0", "ms": 0.0403315376197967, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 8192, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.1684302044875945, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 8192, "round": 0, "kernel": "vllm_fq0", "ms": 0.15249184588280532, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 8192, "round": 0, "kernel": "vllm_fq50", "ms": 0.1521966812458444, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 8192, "round": 0, "kernel": "ref_stock", "ms": 0.15338950751993066, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 8192, "round": 0, "kernel": "ref_tile0", "ms": 0.15426545984604778, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 8192, "round": 0, "kernel": "ref_tile50", "ms": 0.15361660594221938, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 8192, "round": 1, "kernel": "vllm_fq0", "ms": 0.15300690350048046, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 8192, "round": 1, "kernel": "vllm_fq50", "ms": 0.1524522211382986, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 8192, "round": 1, "kernel": "ref_stock", "ms": 0.1534981761625175, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 8192, "round": 1, "kernel": "ref_tile0", "ms": 0.1542384414992073, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 8192, "round": 1, "kernel": "ref_tile50", "ms": 0.15372426126281546, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 8192, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.1684874277266245, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 8192, "round": 2, "kernel": "vllm_fq50", "ms": 0.15230288831672034, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 8192, "round": 2, "kernel": "ref_stock", "ms": 0.1536152092502115, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 8192, "round": 2, "kernel": "ref_tile0", "ms": 0.15419543799707447, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 8192, "round": 2, "kernel": "ref_tile50", "ms": 0.1539994002134385, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 8192, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.16768152632425465, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 8192, "round": 2, "kernel": "vllm_fq0", "ms": 0.15188103428593389, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16384, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.3307523964649409, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16384, "round": 0, "kernel": "vllm_fq0", "ms": 0.30206305615842555, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16384, "round": 0, "kernel": "vllm_fq50", "ms": 0.30025890951020096, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16384, "round": 0, "kernel": "ref_stock", "ms": 0.3051752684801028, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16384, "round": 0, "kernel": "ref_tile0", "ms": 0.30507127738293305, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16384, "round": 0, "kernel": "ref_tile50", "ms": 0.30533308234096557, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16384, "round": 1, "kernel": "vllm_fq0", "ms": 0.3021526258178209, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16384, "round": 1, "kernel": "vllm_fq50", "ms": 0.30075592227477405, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16384, "round": 1, "kernel": "ref_stock", "ms": 0.30452786722490865, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16384, "round": 1, "kernel": "ref_tile0", "ms": 0.30628906930919597, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16384, "round": 1, "kernel": "ref_tile50", "ms": 0.3054964211663351, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16384, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.3296013752012762, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16384, "round": 2, "kernel": "vllm_fq50", "ms": 0.30144760949271066, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16384, "round": 2, "kernel": "ref_stock", "ms": 0.30484843588544275, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16384, "round": 2, "kernel": "ref_tile0", "ms": 0.3063906409167656, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16384, "round": 2, "kernel": "ref_tile50", "ms": 0.3053313352461912, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16384, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.3310471943446568, "users": ["Qwen3-8B down_proj"]}
+{"n": 4096, "k": 12288, "m": 16384, "round": 2, "kernel": "vllm_fq0", "ms": 0.30169523249299235, "users": ["Qwen3-8B down_proj"]}
+{"n": 10240, "k": 8192, "m": 16, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.015837893010471067, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16, "round": 0, "kernel": "vllm_fq0", "ms": 0.015490217075333844, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16, "round": 0, "kernel": "vllm_fq50", "ms": 0.015541270169603518, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16, "round": 0, "kernel": "ref_stock", "ms": 0.013864816256034359, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16, "round": 0, "kernel": "ref_tile0", "ms": 0.014263274379889192, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16, "round": 0, "kernel": "ref_tile50", "ms": 0.014287206328251633, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16, "round": 1, "kernel": "vllm_fq0", "ms": 0.015493910914411942, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16, "round": 1, "kernel": "vllm_fq50", "ms": 0.015545372858901415, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16, "round": 1, "kernel": "ref_stock", "ms": 0.01385270189496643, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16, "round": 1, "kernel": "ref_tile0", "ms": 0.014268512131846075, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16, "round": 1, "kernel": "ref_tile50", "ms": 0.014279216624888492, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.015815364626293633, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16, "round": 2, "kernel": "vllm_fq50", "ms": 0.015546895238533486, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16, "round": 2, "kernel": "ref_stock", "ms": 0.013832326929583263, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16, "round": 2, "kernel": "ref_tile0", "ms": 0.014266984496707179, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16, "round": 2, "kernel": "ref_tile50", "ms": 0.014294157331294011, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.015819628541314565, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16, "round": 2, "kernel": "vllm_fq0", "ms": 0.015504700051449882, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 128, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.01878298597893436, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 128, "round": 0, "kernel": "vllm_fq0", "ms": 0.018459006592079448, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 128, "round": 0, "kernel": "vllm_fq50", "ms": 0.018539667974373366, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 128, "round": 0, "kernel": "ref_stock", "ms": 0.013176504524198558, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 128, "round": 0, "kernel": "ref_tile0", "ms": 0.013548736998158326, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 128, "round": 0, "kernel": "ref_tile50", "ms": 0.01353408543550013, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 128, "round": 1, "kernel": "vllm_fq0", "ms": 0.018474242139519138, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 128, "round": 1, "kernel": "vllm_fq50", "ms": 0.01846736596851814, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 128, "round": 1, "kernel": "ref_stock", "ms": 0.013174356041480182, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 128, "round": 1, "kernel": "ref_tile0", "ms": 0.013586739529384655, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 128, "round": 1, "kernel": "ref_tile50", "ms": 0.013576505866635688, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 128, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.018948769910691464, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 128, "round": 2, "kernel": "vllm_fq50", "ms": 0.018506549548551528, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 128, "round": 2, "kernel": "ref_stock", "ms": 0.013215739578255496, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 128, "round": 2, "kernel": "ref_tile0", "ms": 0.013592486917853667, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 128, "round": 2, "kernel": "ref_tile50", "ms": 0.013579413310124841, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 128, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.01896375650176764, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 128, "round": 2, "kernel": "vllm_fq0", "ms": 0.018462469566665578, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 512, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.028009450475126228, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 512, "round": 0, "kernel": "vllm_fq0", "ms": 0.02480462213824245, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 512, "round": 0, "kernel": "vllm_fq50", "ms": 0.024827258810571455, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 512, "round": 0, "kernel": "ref_stock", "ms": 0.023825975733065823, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 512, "round": 0, "kernel": "ref_tile0", "ms": 0.02396085173374646, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 512, "round": 0, "kernel": "ref_tile50", "ms": 0.023965983350609066, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 512, "round": 1, "kernel": "vllm_fq0", "ms": 0.02481377693309105, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 512, "round": 1, "kernel": "vllm_fq50", "ms": 0.024783835480834432, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 512, "round": 1, "kernel": "ref_stock", "ms": 0.023675470069805096, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 512, "round": 1, "kernel": "ref_tile0", "ms": 0.02381348647949608, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 512, "round": 1, "kernel": "ref_tile50", "ms": 0.023838461994879576, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 512, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.02801173896971492, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 512, "round": 2, "kernel": "vllm_fq50", "ms": 0.024803912100844448, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 512, "round": 2, "kernel": "ref_stock", "ms": 0.02382742624665765, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 512, "round": 2, "kernel": "ref_tile0", "ms": 0.023949446474353674, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 512, "round": 2, "kernel": "ref_tile50", "ms": 0.0238135442779395, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 512, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.028056478000052808, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 512, "round": 2, "kernel": "vllm_fq0", "ms": 0.024596708464419668, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 2048, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.07966906694946621, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 2048, "round": 0, "kernel": "vllm_fq0", "ms": 0.07141892526069171, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 2048, "round": 0, "kernel": "vllm_fq50", "ms": 0.07085639271656229, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 2048, "round": 0, "kernel": "ref_stock", "ms": 0.07014292891774988, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 2048, "round": 0, "kernel": "ref_tile0", "ms": 0.0707934268904321, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 2048, "round": 0, "kernel": "ref_tile50", "ms": 0.07056966687506679, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 2048, "round": 1, "kernel": "vllm_fq0", "ms": 0.07121834893529458, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 2048, "round": 1, "kernel": "vllm_fq50", "ms": 0.07080247936642986, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 2048, "round": 1, "kernel": "ref_stock", "ms": 0.07035144853273116, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 2048, "round": 1, "kernel": "ref_tile0", "ms": 0.07076648655783366, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 2048, "round": 1, "kernel": "ref_tile50", "ms": 0.07049782963122352, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 2048, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.07937246473279184, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 2048, "round": 2, "kernel": "vllm_fq50", "ms": 0.07154191183591851, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 2048, "round": 2, "kernel": "ref_stock", "ms": 0.07017162618696776, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 2048, "round": 2, "kernel": "ref_tile0", "ms": 0.07080576912546485, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 2048, "round": 2, "kernel": "ref_tile50", "ms": 0.07061067967143181, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 2048, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.07969891094303584, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 2048, "round": 2, "kernel": "vllm_fq0", "ms": 0.0713276205472998, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 8192, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.283800412738134, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 8192, "round": 0, "kernel": "vllm_fq0", "ms": 0.2574731302405412, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 8192, "round": 0, "kernel": "vllm_fq50", "ms": 0.2567128668298254, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 8192, "round": 0, "kernel": "ref_stock", "ms": 0.2623112209883752, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 8192, "round": 0, "kernel": "ref_tile0", "ms": 0.26259211634730434, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 8192, "round": 0, "kernel": "ref_tile50", "ms": 0.26112533431869367, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 8192, "round": 1, "kernel": "vllm_fq0", "ms": 0.25607219070353837, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 8192, "round": 1, "kernel": "vllm_fq50", "ms": 0.25550304297655557, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 8192, "round": 1, "kernel": "ref_stock", "ms": 0.2636103127698618, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 8192, "round": 1, "kernel": "ref_tile0", "ms": 0.26240704808424525, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 8192, "round": 1, "kernel": "ref_tile50", "ms": 0.26172808526267466, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 8192, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.28269113328721784, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 8192, "round": 2, "kernel": "vllm_fq50", "ms": 0.256631728966794, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 8192, "round": 2, "kernel": "ref_stock", "ms": 0.2619753727296583, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 8192, "round": 2, "kernel": "ref_tile0", "ms": 0.2629149123649735, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 8192, "round": 2, "kernel": "ref_tile50", "ms": 0.26098807736889607, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 8192, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.283438001360212, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 8192, "round": 2, "kernel": "vllm_fq0", "ms": 0.25751803274111895, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16384, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.5667515838495358, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16384, "round": 0, "kernel": "vllm_fq0", "ms": 0.520550537109375, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16384, "round": 0, "kernel": "vllm_fq50", "ms": 0.5190017700195313, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16384, "round": 0, "kernel": "ref_stock", "ms": 0.5196303537447158, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16384, "round": 0, "kernel": "ref_tile0", "ms": 0.5228772079735471, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16384, "round": 0, "kernel": "ref_tile50", "ms": 0.5227774230527207, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16384, "round": 1, "kernel": "vllm_fq0", "ms": 0.5199789933755364, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16384, "round": 1, "kernel": "vllm_fq50", "ms": 0.5198787609180371, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16384, "round": 1, "kernel": "ref_stock", "ms": 0.520193359162334, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16384, "round": 1, "kernel": "ref_tile0", "ms": 0.5237985617701661, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16384, "round": 1, "kernel": "ref_tile50", "ms": 0.5228004992847711, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16384, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.5674222037515927, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16384, "round": 2, "kernel": "vllm_fq50", "ms": 0.5206277297318347, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16384, "round": 2, "kernel": "ref_stock", "ms": 0.5239788390042489, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16384, "round": 2, "kernel": "ref_tile0", "ms": 0.5253953221005476, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16384, "round": 2, "kernel": "ref_tile50", "ms": 0.5258708738944899, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16384, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.5687084934742154, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 10240, "k": 8192, "m": 16384, "round": 2, "kernel": "vllm_fq0", "ms": 0.5197817365699839, "users": ["Llama-3.3-70B qkv_proj"]}
+{"n": 37888, "k": 3584, "m": 16, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.01894160611288888, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16, "round": 0, "kernel": "vllm_fq0", "ms": 0.01876426794450958, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16, "round": 0, "kernel": "vllm_fq50", "ms": 0.01875082164665288, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16, "round": 0, "kernel": "ref_stock", "ms": 0.020581398091510772, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16, "round": 0, "kernel": "ref_tile0", "ms": 0.020936462689529766, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16, "round": 0, "kernel": "ref_tile50", "ms": 0.020946243361966342, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16, "round": 1, "kernel": "vllm_fq0", "ms": 0.01878784543995605, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16, "round": 1, "kernel": "vllm_fq50", "ms": 0.018801929216784426, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16, "round": 1, "kernel": "ref_stock", "ms": 0.02058134671981137, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16, "round": 1, "kernel": "ref_tile0", "ms": 0.02093983150103866, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16, "round": 1, "kernel": "ref_tile50", "ms": 0.02093753844463414, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.018965423019878337, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16, "round": 2, "kernel": "vllm_fq50", "ms": 0.018792437995269175, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16, "round": 2, "kernel": "ref_stock", "ms": 0.02058678990491221, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16, "round": 2, "kernel": "ref_tile0", "ms": 0.020939012478681907, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16, "round": 2, "kernel": "ref_tile50", "ms": 0.02093619051697727, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.01895541949006469, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16, "round": 2, "kernel": "vllm_fq0", "ms": 0.018781378047694752, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 128, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.02346824549076433, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 128, "round": 0, "kernel": "vllm_fq0", "ms": 0.02290415816331557, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 128, "round": 0, "kernel": "vllm_fq50", "ms": 0.022884694404194286, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 128, "round": 0, "kernel": "ref_stock", "ms": 0.015759901106665225, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 128, "round": 0, "kernel": "ref_tile0", "ms": 0.01602421679914784, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 128, "round": 0, "kernel": "ref_tile50", "ms": 0.01603023999074859, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 128, "round": 1, "kernel": "vllm_fq0", "ms": 0.02289595357132748, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 128, "round": 1, "kernel": "vllm_fq50", "ms": 0.02289616865884335, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 128, "round": 1, "kernel": "ref_stock", "ms": 0.015757852319981412, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 128, "round": 1, "kernel": "ref_tile0", "ms": 0.016023353577886156, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 128, "round": 1, "kernel": "ref_tile50", "ms": 0.016026306513527017, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 128, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.02343125221522946, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 128, "round": 2, "kernel": "vllm_fq50", "ms": 0.02286389363230707, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 128, "round": 2, "kernel": "ref_stock", "ms": 0.01575465279528094, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 128, "round": 2, "kernel": "ref_tile0", "ms": 0.016041604114336607, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 128, "round": 2, "kernel": "ref_tile50", "ms": 0.016022213991396188, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 128, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.023427650777850688, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 128, "round": 2, "kernel": "vllm_fq0", "ms": 0.022868565776098203, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 512, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.04063933421766276, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 512, "round": 0, "kernel": "vllm_fq0", "ms": 0.03609801974654046, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 512, "round": 0, "kernel": "vllm_fq50", "ms": 0.03604838328483777, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 512, "round": 0, "kernel": "ref_stock", "ms": 0.03538225383707384, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 512, "round": 0, "kernel": "ref_tile0", "ms": 0.03551397538647704, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 512, "round": 0, "kernel": "ref_tile50", "ms": 0.03545563072200589, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 512, "round": 1, "kernel": "vllm_fq0", "ms": 0.03609471129063571, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 512, "round": 1, "kernel": "vllm_fq50", "ms": 0.03608733679860683, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 512, "round": 1, "kernel": "ref_stock", "ms": 0.035375786127691565, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 512, "round": 1, "kernel": "ref_tile0", "ms": 0.0355895574228429, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 512, "round": 1, "kernel": "ref_tile50", "ms": 0.03551531253503812, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 512, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.040017489614723345, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 512, "round": 2, "kernel": "vllm_fq50", "ms": 0.03606073198482711, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 512, "round": 2, "kernel": "ref_stock", "ms": 0.03540338557222854, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 512, "round": 2, "kernel": "ref_tile0", "ms": 0.035521630785761545, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 512, "round": 2, "kernel": "ref_tile50", "ms": 0.03546661828302879, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 512, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.039965274117209695, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 512, "round": 2, "kernel": "vllm_fq0", "ms": 0.03593571185133258, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 2048, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.13445668957897067, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 2048, "round": 0, "kernel": "vllm_fq0", "ms": 0.12086591154725093, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 2048, "round": 0, "kernel": "vllm_fq50", "ms": 0.11982973865229438, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 2048, "round": 0, "kernel": "ref_stock", "ms": 0.12139416285035273, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 2048, "round": 0, "kernel": "ref_tile0", "ms": 0.12282257726636983, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 2048, "round": 0, "kernel": "ref_tile50", "ms": 0.12217056082881145, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 2048, "round": 1, "kernel": "vllm_fq0", "ms": 0.12039297764179394, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 2048, "round": 1, "kernel": "vllm_fq50", "ms": 0.12015352835651194, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 2048, "round": 1, "kernel": "ref_stock", "ms": 0.12146374788029886, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 2048, "round": 1, "kernel": "ref_tile0", "ms": 0.12253703354975469, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 2048, "round": 1, "kernel": "ref_tile50", "ms": 0.12220182903204035, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 2048, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.13503038627395303, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 2048, "round": 2, "kernel": "vllm_fq50", "ms": 0.12040305702444981, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 2048, "round": 2, "kernel": "ref_stock", "ms": 0.12139201010427167, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 2048, "round": 2, "kernel": "ref_tile0", "ms": 0.12263073929382638, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 2048, "round": 2, "kernel": "ref_tile50", "ms": 0.12203169777656056, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 2048, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.1346202481711985, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 2048, "round": 2, "kernel": "vllm_fq0", "ms": 0.12046216929248815, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 8192, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.4952140525535301, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 8192, "round": 0, "kernel": "vllm_fq0", "ms": 0.4484949381615019, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 8192, "round": 0, "kernel": "vllm_fq50", "ms": 0.44676535799424094, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 8192, "round": 0, "kernel": "ref_stock", "ms": 0.45668953585337446, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 8192, "round": 0, "kernel": "ref_tile0", "ms": 0.45853750705718993, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 8192, "round": 0, "kernel": "ref_tile50", "ms": 0.4580046903170072, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 8192, "round": 1, "kernel": "vllm_fq0", "ms": 0.44814396763707065, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 8192, "round": 1, "kernel": "vllm_fq50", "ms": 0.44669499730629036, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 8192, "round": 1, "kernel": "ref_stock", "ms": 0.45698319172931223, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 8192, "round": 1, "kernel": "ref_tile0", "ms": 0.4586138078466951, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 8192, "round": 1, "kernel": "ref_tile50", "ms": 0.4576441603440505, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 8192, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.49438850667946127, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 8192, "round": 2, "kernel": "vllm_fq50", "ms": 0.4469872499123598, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 8192, "round": 2, "kernel": "ref_stock", "ms": 0.45561229717266094, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 8192, "round": 2, "kernel": "ref_tile0", "ms": 0.4587380886077881, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 8192, "round": 2, "kernel": "ref_tile50", "ms": 0.4558772455695217, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 8192, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.4929317208223565, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 8192, "round": 2, "kernel": "vllm_fq0", "ms": 0.4486635693547658, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16384, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.9986868263187265, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16384, "round": 0, "kernel": "vllm_fq0", "ms": 0.9099649499963831, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16384, "round": 0, "kernel": "vllm_fq50", "ms": 0.9034208355527935, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16384, "round": 0, "kernel": "ref_stock", "ms": 0.925177001953125, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16384, "round": 0, "kernel": "ref_tile0", "ms": 0.9357975759323995, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16384, "round": 0, "kernel": "ref_tile50", "ms": 0.9314479827880859, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16384, "round": 1, "kernel": "vllm_fq0", "ms": 0.9105513436453683, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16384, "round": 1, "kernel": "vllm_fq50", "ms": 0.9097824561886672, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16384, "round": 1, "kernel": "ref_stock", "ms": 0.9261216457534887, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16384, "round": 1, "kernel": "ref_tile0", "ms": 0.9322755764692258, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16384, "round": 1, "kernel": "ref_tile50", "ms": 0.9307046890258789, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16384, "round": 1, "kernel": "vllm_nvfp4", "ms": 1.005150581473735, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16384, "round": 2, "kernel": "vllm_fq50", "ms": 0.9128018955495906, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16384, "round": 2, "kernel": "ref_stock", "ms": 0.9312676003893967, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16384, "round": 2, "kernel": "ref_tile0", "ms": 0.9377068683599971, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16384, "round": 2, "kernel": "ref_tile50", "ms": 0.9337594985961915, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16384, "round": 2, "kernel": "vllm_nvfp4", "ms": 1.0044694484624648, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 37888, "k": 3584, "m": 16384, "round": 2, "kernel": "vllm_fq0", "ms": 0.9175629899308488, "users": ["Qwen2.5-7B gate_up_proj"]}
+{"n": 8192, "k": 28672, "m": 16, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.04497023811440984, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16, "round": 0, "kernel": "vllm_fq0", "ms": 0.045534961058361696, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16, "round": 0, "kernel": "vllm_fq50", "ms": 0.045552624849991744, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16, "round": 0, "kernel": "ref_stock", "ms": 0.04569775798415304, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16, "round": 0, "kernel": "ref_tile0", "ms": 0.04623768609447292, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16, "round": 0, "kernel": "ref_tile50", "ms": 0.04621425696252331, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16, "round": 1, "kernel": "vllm_fq0", "ms": 0.045547990932826854, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16, "round": 1, "kernel": "vllm_fq50", "ms": 0.04554552557782579, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16, "round": 1, "kernel": "ref_stock", "ms": 0.04569303437275363, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16, "round": 1, "kernel": "ref_tile0", "ms": 0.046222187950155806, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16, "round": 1, "kernel": "ref_tile50", "ms": 0.04620945687096868, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.0449713789499723, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16, "round": 2, "kernel": "vllm_fq50", "ms": 0.045551352988718805, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16, "round": 2, "kernel": "ref_stock", "ms": 0.045689203967786814, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16, "round": 2, "kernel": "ref_tile0", "ms": 0.04622106038310081, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16, "round": 2, "kernel": "ref_tile50", "ms": 0.04620051271827963, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.044970613926373706, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16, "round": 2, "kernel": "vllm_fq0", "ms": 0.04554534160566272, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 128, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.04591599541331834, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 128, "round": 0, "kernel": "vllm_fq0", "ms": 0.04487687445146861, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 128, "round": 0, "kernel": "vllm_fq50", "ms": 0.04430766503666505, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 128, "round": 0, "kernel": "ref_stock", "ms": 0.03947875993483807, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 128, "round": 0, "kernel": "ref_tile0", "ms": 0.040346483104507294, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 128, "round": 0, "kernel": "ref_tile50", "ms": 0.04027616634619373, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 128, "round": 1, "kernel": "vllm_fq0", "ms": 0.04485621032587528, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 128, "round": 1, "kernel": "vllm_fq50", "ms": 0.04430699480799434, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 128, "round": 1, "kernel": "ref_stock", "ms": 0.03944373979960403, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 128, "round": 1, "kernel": "ref_tile0", "ms": 0.04028677493891913, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 128, "round": 1, "kernel": "ref_tile50", "ms": 0.040275336173563686, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 128, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.045878501674859455, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 128, "round": 2, "kernel": "vllm_fq50", "ms": 0.04430233130259481, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 128, "round": 2, "kernel": "ref_stock", "ms": 0.03943862047822051, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 128, "round": 2, "kernel": "ref_tile0", "ms": 0.04028558446683182, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 128, "round": 2, "kernel": "ref_tile50", "ms": 0.040273404121398924, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 128, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.04589196966299068, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 128, "round": 2, "kernel": "vllm_fq0", "ms": 0.04485018699607399, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 512, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.06440332547240812, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 512, "round": 0, "kernel": "vllm_fq0", "ms": 0.055092088008224835, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 512, "round": 0, "kernel": "vllm_fq50", "ms": 0.054966744773561, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 512, "round": 0, "kernel": "ref_stock", "ms": 0.05404012843623088, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 512, "round": 0, "kernel": "ref_tile0", "ms": 0.05435402933173891, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 512, "round": 0, "kernel": "ref_tile50", "ms": 0.054265607256141796, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 512, "round": 1, "kernel": "vllm_fq0", "ms": 0.05513945983274139, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 512, "round": 1, "kernel": "vllm_fq50", "ms": 0.05500088009224119, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 512, "round": 1, "kernel": "ref_stock", "ms": 0.054012552333248164, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 512, "round": 1, "kernel": "ref_tile0", "ms": 0.05419921300713622, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 512, "round": 1, "kernel": "ref_tile50", "ms": 0.0541055518460561, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 512, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.06398361607601769, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 512, "round": 2, "kernel": "vllm_fq50", "ms": 0.05488768289255541, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 512, "round": 2, "kernel": "ref_stock", "ms": 0.05407471829150097, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 512, "round": 2, "kernel": "ref_tile0", "ms": 0.05449902484405252, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 512, "round": 2, "kernel": "ref_tile50", "ms": 0.05415942295488105, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 512, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.06404848369968125, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 512, "round": 2, "kernel": "vllm_fq0", "ms": 0.05511756558246895, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 2048, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.2228051953367378, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 2048, "round": 0, "kernel": "vllm_fq0", "ms": 0.19444882411756947, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 2048, "round": 0, "kernel": "vllm_fq50", "ms": 0.19424506247765605, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 2048, "round": 0, "kernel": "ref_stock", "ms": 0.19308670279905968, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 2048, "round": 0, "kernel": "ref_tile0", "ms": 0.1947158473503543, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 2048, "round": 0, "kernel": "ref_tile50", "ms": 0.19363788784486463, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 2048, "round": 1, "kernel": "vllm_fq0", "ms": 0.1944123436422909, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 2048, "round": 1, "kernel": "vllm_fq50", "ms": 0.19414073862928025, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 2048, "round": 1, "kernel": "ref_stock", "ms": 0.19363826955093366, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 2048, "round": 1, "kernel": "ref_tile0", "ms": 0.19433629211993175, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 2048, "round": 1, "kernel": "ref_tile50", "ms": 0.1939652451704429, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 2048, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.22278899742812708, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 2048, "round": 2, "kernel": "vllm_fq50", "ms": 0.19411086592046983, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 2048, "round": 2, "kernel": "ref_stock", "ms": 0.19337507621529176, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 2048, "round": 2, "kernel": "ref_tile0", "ms": 0.19447477042440048, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 2048, "round": 2, "kernel": "ref_tile50", "ms": 0.1938642100283974, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 2048, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.22299521982774953, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 2048, "round": 2, "kernel": "vllm_fq0", "ms": 0.19480973613055455, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 8192, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.9156724906262056, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 8192, "round": 0, "kernel": "vllm_fq0", "ms": 0.822414849021218, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 8192, "round": 0, "kernel": "vllm_fq50", "ms": 0.8132488766232052, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 8192, "round": 0, "kernel": "ref_stock", "ms": 0.8151278120748113, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 8192, "round": 0, "kernel": "ref_tile0", "ms": 0.8141930862512003, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 8192, "round": 0, "kernel": "ref_tile50", "ms": 0.8033140005309725, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 8192, "round": 1, "kernel": "vllm_fq0", "ms": 0.817707039969308, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 8192, "round": 1, "kernel": "vllm_fq50", "ms": 0.817725088936942, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 8192, "round": 1, "kernel": "ref_stock", "ms": 0.8146904839409722, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 8192, "round": 1, "kernel": "ref_tile0", "ms": 0.8125218571843327, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 8192, "round": 1, "kernel": "ref_tile50", "ms": 0.7995541890462239, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 8192, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.9212340186623966, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 8192, "round": 2, "kernel": "vllm_fq50", "ms": 0.823970428884846, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 8192, "round": 2, "kernel": "ref_stock", "ms": 0.8058393699688147, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 8192, "round": 2, "kernel": "ref_tile0", "ms": 0.806564372745368, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 8192, "round": 2, "kernel": "ref_tile50", "ms": 0.8031801203245758, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 8192, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.9211722237723214, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 8192, "round": 2, "kernel": "vllm_fq0", "ms": 0.8272149769682863, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16384, "round": 0, "kernel": "vllm_nvfp4", "ms": 1.7882664998372397, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16384, "round": 0, "kernel": "vllm_fq0", "ms": 1.689201287463703, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16384, "round": 0, "kernel": "vllm_fq50", "ms": 1.635883536390079, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16384, "round": 0, "kernel": "ref_stock", "ms": 1.6077460012128277, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16384, "round": 0, "kernel": "ref_tile0", "ms": 1.6086257437001104, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16384, "round": 0, "kernel": "ref_tile50", "ms": 1.6018233091934868, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16384, "round": 1, "kernel": "vllm_fq0", "ms": 1.636789793609291, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16384, "round": 1, "kernel": "vllm_fq50", "ms": 1.6285853123926854, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16384, "round": 1, "kernel": "ref_stock", "ms": 1.6164719298645691, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16384, "round": 1, "kernel": "ref_tile0", "ms": 1.6111509444865773, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16384, "round": 1, "kernel": "ref_tile50", "ms": 1.6055589901503695, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16384, "round": 1, "kernel": "vllm_nvfp4", "ms": 1.7989832381127586, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16384, "round": 2, "kernel": "vllm_fq50", "ms": 1.6079930668383573, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16384, "round": 2, "kernel": "ref_stock", "ms": 1.6199157058551747, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16384, "round": 2, "kernel": "ref_tile0", "ms": 1.6153594307277515, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16384, "round": 2, "kernel": "ref_tile50", "ms": 1.6076801963474439, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16384, "round": 2, "kernel": "vllm_nvfp4", "ms": 1.7973694599850076, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 8192, "k": 28672, "m": 16384, "round": 2, "kernel": "vllm_fq0", "ms": 1.6852857044764926, "users": ["Llama-3.3-70B down_proj"]}
+{"n": 57344, "k": 8192, "m": 16, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.05759525500694743, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16, "round": 0, "kernel": "vllm_fq0", "ms": 0.05779260802907303, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16, "round": 0, "kernel": "vllm_fq50", "ms": 0.05765189677825856, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16, "round": 0, "kernel": "ref_stock", "ms": 0.05635994373469305, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16, "round": 0, "kernel": "ref_tile0", "ms": 0.056599901711436404, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16, "round": 0, "kernel": "ref_tile50", "ms": 0.0568867513578232, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16, "round": 1, "kernel": "vllm_fq0", "ms": 0.0577842652239548, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16, "round": 1, "kernel": "vllm_fq50", "ms": 0.05782754234723838, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16, "round": 1, "kernel": "ref_stock", "ms": 0.058227519442455286, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16, "round": 1, "kernel": "ref_tile0", "ms": 0.05795023442264194, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16, "round": 1, "kernel": "ref_tile50", "ms": 0.057830174511602446, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.057751743512923656, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16, "round": 2, "kernel": "vllm_fq50", "ms": 0.05783996943613929, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16, "round": 2, "kernel": "ref_stock", "ms": 0.05809348088742859, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16, "round": 2, "kernel": "ref_tile0", "ms": 0.05792175031602869, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16, "round": 2, "kernel": "ref_tile50", "ms": 0.058374033129466055, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.05776159021238618, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16, "round": 2, "kernel": "vllm_fq0", "ms": 0.05793562744547914, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 128, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.0770324891782686, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 128, "round": 0, "kernel": "vllm_fq0", "ms": 0.07383847947366193, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 128, "round": 0, "kernel": "vllm_fq50", "ms": 0.07410605233474818, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 128, "round": 0, "kernel": "ref_stock", "ms": 0.06174530315064286, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 128, "round": 0, "kernel": "ref_tile0", "ms": 0.06175894536891906, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 128, "round": 0, "kernel": "ref_tile50", "ms": 0.061872115346896475, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 128, "round": 1, "kernel": "vllm_fq0", "ms": 0.07350602868485123, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 128, "round": 1, "kernel": "vllm_fq50", "ms": 0.07417747904851532, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 128, "round": 1, "kernel": "ref_stock", "ms": 0.06025325716059749, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 128, "round": 1, "kernel": "ref_tile0", "ms": 0.060513200877126166, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 128, "round": 1, "kernel": "ref_tile50", "ms": 0.06031619991647221, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 128, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.07620580145653258, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 128, "round": 2, "kernel": "vllm_fq50", "ms": 0.07280320991991658, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 128, "round": 2, "kernel": "ref_stock", "ms": 0.06027744288843249, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 128, "round": 2, "kernel": "ref_tile0", "ms": 0.06039681657378759, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 128, "round": 2, "kernel": "ref_tile50", "ms": 0.0604970187597738, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 128, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.076214051170471, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 128, "round": 2, "kernel": "vllm_fq0", "ms": 0.07282396510986858, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 512, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.124399754515925, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 512, "round": 0, "kernel": "vllm_fq0", "ms": 0.11005697023900014, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 512, "round": 0, "kernel": "vllm_fq50", "ms": 0.11020724218234858, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 512, "round": 0, "kernel": "ref_stock", "ms": 0.10962020200673733, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 512, "round": 0, "kernel": "ref_tile0", "ms": 0.11011067014752013, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 512, "round": 0, "kernel": "ref_tile50", "ms": 0.1097612939471223, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 512, "round": 1, "kernel": "vllm_fq0", "ms": 0.11030095747564916, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 512, "round": 1, "kernel": "vllm_fq50", "ms": 0.11012299027961392, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 512, "round": 1, "kernel": "ref_stock", "ms": 0.10814272488518985, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 512, "round": 1, "kernel": "ref_tile0", "ms": 0.1085258889037812, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 512, "round": 1, "kernel": "ref_tile50", "ms": 0.10815932586028411, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 512, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.12321694177171962, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 512, "round": 2, "kernel": "vllm_fq50", "ms": 0.10835007531478222, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 512, "round": 2, "kernel": "ref_stock", "ms": 0.10862800388363784, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 512, "round": 2, "kernel": "ref_tile0", "ms": 0.10898968171791212, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 512, "round": 2, "kernel": "ref_tile50", "ms": 0.1082482495465436, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 512, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.12327577211000063, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 512, "round": 2, "kernel": "vllm_fq0", "ms": 0.10870179957505652, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 2048, "round": 0, "kernel": "vllm_nvfp4", "ms": 0.4154376075381324, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 2048, "round": 0, "kernel": "vllm_fq0", "ms": 0.37185262579666944, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 2048, "round": 0, "kernel": "vllm_fq50", "ms": 0.3714841651916504, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 2048, "round": 0, "kernel": "ref_stock", "ms": 0.37743625022526694, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 2048, "round": 0, "kernel": "ref_tile0", "ms": 0.37752399686016613, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 2048, "round": 0, "kernel": "ref_tile50", "ms": 0.3755761176040492, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 2048, "round": 1, "kernel": "vllm_fq0", "ms": 0.3716025630130043, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 2048, "round": 1, "kernel": "vllm_fq50", "ms": 0.3710170717023182, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 2048, "round": 1, "kernel": "ref_stock", "ms": 0.37702348497178817, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 2048, "round": 1, "kernel": "ref_tile0", "ms": 0.3770379331923023, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 2048, "round": 1, "kernel": "ref_tile50", "ms": 0.3772470309649627, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 2048, "round": 1, "kernel": "vllm_nvfp4", "ms": 0.41851476116366804, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 2048, "round": 2, "kernel": "vllm_fq50", "ms": 0.3707908630371094, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 2048, "round": 2, "kernel": "ref_stock", "ms": 0.3760830711194363, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 2048, "round": 2, "kernel": "ref_tile0", "ms": 0.37712813036607284, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 2048, "round": 2, "kernel": "ref_tile50", "ms": 0.37572787918207295, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 2048, "round": 2, "kernel": "vllm_nvfp4", "ms": 0.41645564970010185, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 2048, "round": 2, "kernel": "vllm_fq0", "ms": 0.3712412516276042, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 8192, "round": 0, "kernel": "vllm_nvfp4", "ms": 1.551756466136259, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 8192, "round": 0, "kernel": "vllm_fq0", "ms": 1.4305935063637978, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 8192, "round": 0, "kernel": "vllm_fq50", "ms": 1.4232631138392857, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 8192, "round": 0, "kernel": "ref_stock", "ms": 1.4471815563383557, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 8192, "round": 0, "kernel": "ref_tile0", "ms": 1.4610194037942326, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 8192, "round": 0, "kernel": "ref_tile50", "ms": 1.459043558361461, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 8192, "round": 1, "kernel": "vllm_fq0", "ms": 1.4365745470361801, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 8192, "round": 1, "kernel": "vllm_fq50", "ms": 1.420034390051388, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 8192, "round": 1, "kernel": "ref_stock", "ms": 1.4476088736821147, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 8192, "round": 1, "kernel": "ref_tile0", "ms": 1.459781231266437, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 8192, "round": 1, "kernel": "ref_tile50", "ms": 1.4587751650342753, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 8192, "round": 1, "kernel": "vllm_nvfp4", "ms": 1.5565277997185203, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 8192, "round": 2, "kernel": "vllm_fq50", "ms": 1.4232173246495865, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 8192, "round": 2, "kernel": "ref_stock", "ms": 1.4519408453078497, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 8192, "round": 2, "kernel": "ref_tile0", "ms": 1.461281427062384, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 8192, "round": 2, "kernel": "ref_tile50", "ms": 1.4585429071222693, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 8192, "round": 2, "kernel": "vllm_nvfp4", "ms": 1.554958298627068, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 8192, "round": 2, "kernel": "vllm_fq0", "ms": 1.4274023056030272, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16384, "round": 0, "kernel": "vllm_nvfp4", "ms": 3.6183929443359375, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16384, "round": 0, "kernel": "vllm_fq0", "ms": 3.182384899684361, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16384, "round": 0, "kernel": "vllm_fq50", "ms": 3.174924160571808, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16384, "round": 0, "kernel": "ref_stock", "ms": 3.275945785197806, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16384, "round": 0, "kernel": "ref_tile0", "ms": 3.2653544108072916, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16384, "round": 0, "kernel": "ref_tile50", "ms": 3.251729052999745, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16384, "round": 1, "kernel": "vllm_fq0", "ms": 3.1870182118517287, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16384, "round": 1, "kernel": "vllm_fq50", "ms": 3.1753923132064497, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16384, "round": 1, "kernel": "ref_stock", "ms": 3.2771279708198877, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16384, "round": 1, "kernel": "ref_tile0", "ms": 3.2822218153211806, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16384, "round": 1, "kernel": "ref_tile50", "ms": 3.280230034722222, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16384, "round": 1, "kernel": "vllm_nvfp4", "ms": 3.605230555814855, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16384, "round": 2, "kernel": "vllm_fq50", "ms": 3.1831300969709426, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16384, "round": 2, "kernel": "ref_stock", "ms": 3.2791342228016953, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16384, "round": 2, "kernel": "ref_tile0", "ms": 3.28045654296875, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16384, "round": 2, "kernel": "ref_tile50", "ms": 3.277847621751868, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16384, "round": 2, "kernel": "vllm_nvfp4", "ms": 3.6115040249294705, "users": ["Llama-3.3-70B gate_up_proj"]}
+{"n": 57344, "k": 8192, "m": 16384, "round": 2, "kernel": "vllm_fq0", "ms": 3.1915447837428044, "users": ["Llama-3.3-70B gate_up_proj"]}
