@@ -12,23 +12,39 @@ Measured in the paper, with each model's own maps:
 | RTX PRO 6000 (SM120) | 16x64 | <= 2.9% | within 1.1% |
 | RTX 5090 (SM120) | 16x64 | <= 2.6% | within 0.4% |
 
-New for this RFC: a GB200 sweep over 33 projection shapes, from 2048 x 2048 (Llama-3.2-1B) to 106496 x 16384 (Llama-3.1-405B), with half of the 256x64 tiles E0M3. Time overhead; negative means faster:
+New for this RFC: a GB200 GEMM sweep over 33 projection shapes (Llama-3.2-1B to Llama-3.1-405B) at M = 16 to 16384, with half of the 256x64 weight tiles E0M3.
 
-| M | MixFP4 vs stock NVFP4, median | worst shape | Proposed kernel vs `cutlass_scaled_fp4_mm`, median |
-|---|---|---|---|
-| 16 | +2.5% | +10.2% | -0.9% |
-| 128 | +1.8% | +4.7% | -3.7% |
-| 512 | +0.9% | +5.4% | -13.1% |
-| 2048 | +0.4% | +6.0% | -10.8% |
-| 8192 | +0.4% | +1.5% | -9.6% |
-| 16384 | +0.3% | +1.3% | -9.2% |
+- **MixFP4 costs a median +0.4% over stock NVFP4 at M >= 512** (132 shape-M pairs). The worst case is +6.0%, on the smallest layer (2048 x 2048).
+- **The proposed kernel is 1.04x-1.25x faster than `cutlass_scaled_fp4_mm` at M >= 512** (median 1.11x). Most of that is its epilogue, not the format; see section 3 and open question 1.
+- **Which format a tile uses does not matter.** A 50% E0M3 map runs within 0.4% of an all-E2M1 map.
 
-- **MixFP4 costs under 1% at M >= 512 on the median shape.** This column compares the paper's per-tile kernel with its own stock NVFP4 build, so the two differ only in the per-tile format selection.
-- **The worst cases are small layers.** Every cell above +2.6% at M >= 2048 is the 2048 x 2048 shape.
-- **Which format a tile uses does not matter.** A 50% E0M3 map runs as fast as an all-E2M1 map (median difference within 0.4%).
-- **The proposed kernel is faster than `cutlass_scaled_fp4_mm` at every shape for M >= 512.** Most of that is its epilogue, not the format; see section 3 and open question 1.
+**MixFP4 vs stock NVFP4** at M = 2048: the paper's per-tile kernel against its own stock NVFP4 build, which differ only in the per-tile format selection.
 
-Method, noise and per-shape tables are under "Any Other Things".
+| Layer | N | K | stock NVFP4 (µs) | MixFP4 (µs) | Overhead |
+|:---|---:|---:|---:|---:|---:|
+| Llama-3.2-1B `o_proj` | 2048 | 2048 | 6.1 | 6.4 | +6.0% |
+| Llama-3.2-1B `gate_up_proj` | 16384 | 2048 | 33.6 | 33.9 | +0.9% |
+| Llama-3.1-8B `qkv_proj` | 6144 | 4096 | 21.7 | 21.9 | +0.6% |
+| Llama-3.1-8B `gate_up_proj` | 28672 | 4096 | 105 | 105 | +0.2% |
+| Llama-3.1-8B `down_proj` | 4096 | 14336 | 46.3 | 46.5 | +0.5% |
+| Phi-4 `gate_up_proj` | 35840 | 5120 | 159 | 159 | +0.0% |
+| Llama-3.3-70B `gate_up_proj` | 57344 | 8192 | 377 | 376 | -0.1% |
+| Llama-3.1-405B `gate_up_proj` | 106496 | 16384 | 1,312 | 1,314 | +0.2% |
+
+**Proposed vLLM kernel vs `cutlass_scaled_fp4_mm`** at M = 2048:
+
+| Layer | N | K | `cutlass_scaled_fp4_mm` (µs) | proposed kernel (µs) | Speedup |
+|:---|---:|---:|---:|---:|---:|
+| Llama-3.2-1B `o_proj` | 2048 | 2048 | 8.6 | 6.9 | 1.24x |
+| Llama-3.2-1B `gate_up_proj` | 16384 | 2048 | 37.6 | 34.1 | 1.10x |
+| Llama-3.1-8B `qkv_proj` | 6144 | 4096 | 23.7 | 22.7 | 1.04x |
+| Llama-3.1-8B `gate_up_proj` | 28672 | 4096 | 117 | 104 | 1.12x |
+| Llama-3.1-8B `down_proj` | 4096 | 14336 | 53.3 | 48.7 | 1.10x |
+| Phi-4 `gate_up_proj` | 35840 | 5120 | 175 | 157 | 1.12x |
+| Llama-3.3-70B `gate_up_proj` | 57344 | 8192 | 416 | 371 | 1.12x |
+| Llama-3.1-405B `gate_up_proj` | 106496 | 16384 | 1,447 | 1,293 | 1.12x |
+
+Times are the median of 3 interleaved rounds. Setup, method and the full per-shape results are under "Any Other Things".
 
 **Blackwell GPUs (SM100 and SM120) can run mixed-format NVFP4 MMAs**
 Each operand of an FP4 MMA can be read as either E2M1 (NVFP4) or E0M3 (uniform INT4), chosen separately for A and B and per MMA, so even E2M1 x E0M3 is possible at full FP4 speed. So E2M1 activations can be multiplied directly by E0M3 weights, without dequantizing and without an extra MMA.
